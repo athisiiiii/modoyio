@@ -1,0 +1,204 @@
+.top {
+  height: 120px;
+  background: linear-gradient(to right, #ff6f61, #ffb74d);
+  margin: 0;
+}
+.name {
+  font-size: 35px;
+  font-weight: bold;
+  color: white;
+  font-family: Arial, Helvetica, sans-serif;
+  text-align: center;
+  padding-top: 10px;
+}
+.one {
+  font-size: 25px;
+  font-weight: bold;
+  color: white;
+  font-family: Arial, Helvetica, sans-serif;
+  text-align: center;
+}
+.two {
+  height: 400px;
+  width: 700px;
+  background-color: white;
+  margin-top: 10px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  font-size: 40px;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  text-align: center;
+}
+.lol {
+  font-size: 25px;
+  font-weight: bold;
+  color: white;
+  font-family: Arial, Helvetica, sans-serif;
+  text-align: center;
+}
+.to {
+  font-size: 40px;
+  background-color: white;
+  height: 400px;
+  width: 700px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+img {
+  height: 150px;
+  width: 150px;
+  border-radius: 50%;
+  border: 5px solid #ff6f61;
+}
+p {
+  font-size: 20px;
+  text-align: center;
+}
+.container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  box-sizing: border-box;
+}
+input {
+  height: 30px;
+  width: 600px;
+  border-radius: 10px;
+  margin-top: 10px;
+  border: 1px solid gray;
+}
+.message {
+  padding-bottom: 60px;
+}
+.div {
+  font-size: 20px;
+  color: #f9f9f9;
+  background: linear-gradient(to right, #ff6f61, #ffb74d);
+  height: 40px;
+  text-align: center;
+  padding-top: 30px;
+  font-family: Arial, Helvetica, sans-serif;
+}
+body {
+  margin: 0;
+  background: linear-gradient(to right, #f9f9f9, #e0e0e0);
+}
+.button {
+  cursor: pointer;
+  height: 40px;
+  width: 600px;
+  margin-top: 20px;
+  background-color: #ff6f61;
+  font-size: 20px;
+  border: none;
+  color: white;
+  border-radius: 10px;
+}
+.about {
+  color: #ff6f61;
+  font-family: Arial, Helvetica, sans-serif;
+  font-weight: bold;
+}
+.contact {
+  color: #ff6f61;
+  margin-top: 30px;
+}
+/* Mobile Responsive Design */
+@media (max-width: 768px) {
+  .top {
+    height: auto;
+    padding: 15px 10px;
+  }
+
+  .name {
+    font-size: 28px;
+  }
+
+  .one {
+    font-size: 18px;
+  }
+
+  .container {
+    width: 100%;
+    padding: 10px;
+    box-sizing: border-box;
+  }
+
+  .two,
+  .to {
+    width: 95%;
+    height: auto;
+    min-height: 400px;
+    padding: 20px;
+    box-sizing: border-box;
+  }
+
+  img {
+    height: 120px;
+    width: 120px;
+  }
+
+  .about,
+  .contact {
+    font-size: 30px;
+  }
+
+  p {
+    font-size: 17px;
+    padding: 0 10px;
+  }
+
+  input {
+    width: 90%;
+    height: 35px;
+  }
+
+  .message {
+    padding-bottom: 50px;
+  }
+
+  .button {
+    width: 90%;
+    font-size: 17px;
+  }
+
+  .div {
+    font-size: 16px;
+    height: auto;
+    padding: 15px 5px;
+  }
+}
+
+/* Very small screens */
+@media (max-width: 400px) {
+  .name {
+    font-size: 24px;
+  }
+
+  .one {
+    font-size: 15px;
+  }
+
+  .two,
+  .to {
+    width: 100%;
+  }
+
+  .about,
+  .contact {
+    font-size: 25px;
+  }
+
+  p {
+    font-size: 15px;
+  }
+}
